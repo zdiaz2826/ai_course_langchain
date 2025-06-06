@@ -1,0 +1,25 @@
+{
+  "name": "src",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:intro": "node -r ts-node/register  --env-file=.env  src/intro/index.ts",
+    "start:chat": "node -r ts-node/register  --env-file=.env  src/chat_app/index.ts",
+    "start:tools": "node -r ts-node/register  --env-file=.env  src/tools/index.ts",
+    "start:flight-assistant": "node -r ts-node/register  --env-file=.env  src/flight_assistant/index.ts",
+    "start:image_generation": "node -r ts-node/register  --env-file=.env  src/image_generation/index.ts",
+    "start:audio": "node -r ts-node/register  --env-file=.env  src/audio/index.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "openai": "^5.1.1",
+    "tiktoken": "^1.0.21"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
