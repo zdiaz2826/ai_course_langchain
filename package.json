@@ -8,13 +8,22 @@
     "start:tools": "node -r ts-node/register  --env-file=.env  src/tools/index.ts",
     "start:flight-assistant": "node -r ts-node/register  --env-file=.env  src/flight_assistant/index.ts",
     "start:image_generation": "node -r ts-node/register  --env-file=.env  src/image_generation/index.ts",
-    "start:audio": "node -r ts-node/register  --env-file=.env  src/audio/index.ts"
+    "start:audio": "node -r ts-node/register  --env-file=.env  src/audio/index.ts",
+    "start:langchain": "node -r ts-node/register  --env-file=.env  src/langchain/index.ts",
+    "start:langchain-op": "node -r ts-node/register  --env-file=.env  src/langchain/outputParser.ts",
+    "start:rag": "node -r ts-node/register  --env-file=.env  src/basic_rag/index.ts",
+    "start:langsmith": "node -r ts-node/register  --env-file=.env  src/langsmith/index.ts"
   },
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@langchain/core": "^0.3.57",
+    "@langchain/openai": "^0.5.12",
+    "langchain": "^0.3.27",
+    "langsmith": "^0.3.30",
     "openai": "^5.1.1",
+    "openevals": "^0.1.0",
     "tiktoken": "^1.0.21"
   },
   "devDependencies": {
